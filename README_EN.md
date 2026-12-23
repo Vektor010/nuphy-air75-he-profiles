@@ -22,6 +22,7 @@
 [![Polling](https://img.shields.io/badge/Polling_Rate-8000Hz-F97316?style=for-the-badge)](#)
 [![CS2](https://img.shields.io/badge/CS2-VAC_Safe_(No_SOCD)-9333EA?style=for-the-badge)](#)
 [![Driver](https://img.shields.io/badge/NuPhyIO-v2.2.9_%7C_FW_113-475569?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-MIT-475569?style=for-the-badge)](LICENSE)
 
 <br/>
 
@@ -154,9 +155,6 @@ Pair these keyboard profiles with low-latency Windows & CS2 optimizations:
 
 <a href="https://t.me/nexcorepc/"><img src="https://img.shields.io/badge/Telegram-%40nexcorepc-000000?style=for-the-badge&logo=telegram&logoColor=00F5FF" alt="Telegram"/></a>&nbsp;<a href="https://www.youtube.com/@Skylake159/videos"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF00E5" alt="YouTube"/></a>&nbsp;<a href="https://steamcommunity.com/id/159rus/"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=BD00FF" alt="Steam"/></a>
 
-<br/>
-<sub>NexCore PC Ecosystem · Vektor010 · 2026</sub>
-
 </div>
 
 ---
@@ -164,3 +162,9 @@ Pair these keyboard profiles with low-latency Windows & CS2 optimizations:
 ## 🏷️ SEO Keywords & Search Tags
 
 `nuphy-air75-he` `nuphy-air75-he-best-settings` `nuphyio-profiles` `gateron-magnetic-jade-pro-settings` `hall-effect-keyboard-config` `rapid-trigger-cs2` `cs2-rapid-trigger-settings` `gta5-flying-controls-75-percent-keyboard` `gta5-numpad-arrow-keys` `gta6-config` `8000hz-polling-rate` `low-profile-hall-effect` `zero-input-lag` `vektor010` `nexcorepc`
+
+---
+
+<div align="center">
+  <sub>NexCore PC Ecosystem · Vektor010 · 2026 · <a href="LICENSE">MIT License</a></sub>
+</div>

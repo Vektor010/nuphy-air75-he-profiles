@@ -22,6 +22,7 @@
 [![Polling](https://img.shields.io/badge/Polling_Rate-8000Hz-F97316?style=for-the-badge)](#)
 [![CS2](https://img.shields.io/badge/CS2-VAC_Safe_(No_SOCD)-9333EA?style=for-the-badge)](#)
 [![Driver](https://img.shields.io/badge/NuPhyIO-v2.2.9_%7C_FW_113-475569?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-MIT-475569?style=for-the-badge)](LICENSE)
 
 <br/>
 
@@ -165,9 +166,6 @@
 
 <a href="https://t.me/nexcorepc/"><img src="https://img.shields.io/badge/Telegram-%40nexcorepc-000000?style=for-the-badge&logo=telegram&logoColor=00F5FF" alt="Telegram"/></a>&nbsp;<a href="https://www.youtube.com/@Skylake159/videos"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF00E5" alt="YouTube"/></a>&nbsp;<a href="https://steamcommunity.com/id/159rus/"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=BD00FF" alt="Steam"/></a>
 
-<br/>
-<sub>NexCore PC Ecosystem · Vektor010 · 2026</sub>
-
 </div>
 
 ---
@@ -175,3 +173,9 @@
 ## 🏷️ SEO-теги и поисковые запросы
 
 `nuphy-air75-he` `nuphy-air75-he-profiles` `nuphyio` `nuphy-io-config` `gateron-magnetic-jade-pro` `hall-effect-keyboard` `rapid-trigger-settings` `cs2-keyboard-config` `cs2-rapid-trigger` `gta5-flying-numpad` `gta-5-как-летать-без-нумпада` `gta6-config` `8000hz-keyboard` `low-profile-gaming-keyboard` `магнитная-клавиатура-настройка` `настройка-nuphy-air75-he` `лучшие-настройки-rapid-trigger` `75-процентная-клавиатура-gta-5` `zero-input-lag` `vektor010` `nexcorepc`
+
+---
+
+<div align="center">
+  <sub>NexCore PC Ecosystem · Vektor010 · 2026 · <a href="LICENSE">MIT License</a></sub>
+</div>
