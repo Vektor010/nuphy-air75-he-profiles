@@ -134,17 +134,59 @@
 
 ---
 
-## 🌐 Сообщество и ресурсы — **NexCore PC**
+## ⚡ Рекомендуемые проекты экосистемы NexCore PC
 
-* 💬 **[Telegram-канал и группа NexCore PC](https://t.me/nexcorepc)** — оптимизация Windows с низким input lag, конфиги для CS2 и разборы железа.
-* 📺 **[YouTube-канал @Skylake159](https://www.youtube.com/@Skylake159)** — тесты задержки ввода и производительности.
+Для максимального отклика в CS2 и GTA 5/6 сочетайте профили клавиатуры с другими инструментами:
+
+| Категория | Репозиторий | Что даёт в связке с Air75 HE |
+| :--- | :--- | :--- |
+| 🎯 CS2 | **[cs2-autoexec](https://github.com/Vektor010/cs2-autoexec)** | Нулевая буферизация ввода, Sub-Tick неткод, прицел и бинды для Premier / Faceit |
+| 🖥️ Windows | **[axis](https://github.com/Vektor010/axis)** | Оптимизация ядра Windows 10/11, снижение DPC-задержки и input lag |
+| 🎮 FPS / GPU | **[msi-afterburner-rtss](https://github.com/Vektor010/msi-afterburner-rtss)** | Ровный фреймтайм и оверлей мониторинга без фоновой нагрузки |
+| ⚡ Система | **[windows-11-gaming-optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** | Отключение телеметрии, снижение системной задержки и быстрый откат |
+
+---
+
+## ⭐ Поддержка проекта
 
 <div align="center">
-  <sub>NexCore PC Ecosystem · Vektor010 · 2026</sub>
+  <a href="https://github.com/Vektor010/nuphy-air75-he-profiles/stargazers">
+    <img src="https://img.shields.io/badge/⭐_Поставить_звезду-Star_Repo-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Star"/>
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/Vektor010/nuphy-air75-he-profiles/archive/refs/heads/main.zip">
+    <img src="https://img.shields.io/badge/⬇️_Скачать_профили-Download_ZIP-10B981?style=for-the-badge&logo=files&logoColor=white" alt="Download"/>
+  </a>
 </div>
 
 ---
 
-## 🏷️ Теги для поиска
+<div align="center">
 
-`nuphy-air75-he` `nuphyio` `gateron-magnetic-jade-pro` `hall-effect-keyboard` `rapid-trigger-settings` `cs2-keyboard-config` `gta5-flying-numpad` `gta6-config` `8000hz-keyboard` `low-profile-gaming-keyboard` `магнитная-клавиатура` `настройка-nuphy-air75-he` `rapid-trigger-настройки` `vektor010` `nexcorepc`
+### • SECURE COMM-CHANNELS •
+
+<a href="https://t.me/nexcorepc/">
+  <img src="https://img.shields.io/badge/Telegram-%40nexcorepc-000000?style=for-the-badge&logo=telegram&logoColor=00F5FF" alt="Telegram">
+</a>&nbsp;
+<a href="https://www.youtube.com/@Skylake159/videos">
+  <img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF00E5" alt="YouTube">
+</a>&nbsp;
+<a href="https://steamcommunity.com/id/159rus/">
+  <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=BD00FF" alt="Steam">
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Vektor010/Vektor010/blob/main/style/README.ru.md">
+  <img src="https://img.shields.io/badge/🎨_Единый_стиль_Vektor010-Промпты_для_ИИ_и_GIF-050510?style=flat-square&logo=markdown&logoColor=00F0FF" alt="Vektor010 Brand Style & AI Prompts">
+</a>
+
+<br/><br/>
+<sub>NexCore PC Ecosystem · Vektor010 · 2026</sub>
+
+</div>
+
+---
+
+## 🏷️ SEO-теги и поисковые запросы
+
+`nuphy-air75-he` `nuphy-air75-he-profiles` `nuphyio` `nuphy-io-config` `gateron-magnetic-jade-pro` `hall-effect-keyboard` `rapid-trigger-settings` `cs2-keyboard-config` `cs2-rapid-trigger` `gta5-flying-numpad` `gta-5-как-летать-без-нумпада` `gta6-config` `8000hz-keyboard` `low-profile-gaming-keyboard` `магнитная-клавиатура-настройка` `настройка-nuphy-air75-he` `лучшие-настройки-rapid-trigger` `75-процентная-клавиатура-gta-5` `zero-input-lag` `vektor010` `nexcorepc`
