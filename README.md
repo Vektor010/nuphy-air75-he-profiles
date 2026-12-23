@@ -150,12 +150,7 @@
 ## ⭐ Поддержка проекта
 
 <div align="center">
-  <a href="https://github.com/Vektor010/nuphy-air75-he-profiles/stargazers">
-    <img src="https://img.shields.io/badge/⭐_Поставить_звезду-Star_Repo-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Star"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/Vektor010/nuphy-air75-he-profiles/archive/refs/heads/main.zip">
-    <img src="https://img.shields.io/badge/⬇️_Скачать_профили-Download_ZIP-10B981?style=for-the-badge&logo=files&logoColor=white" alt="Download"/>
-  </a>
+  <a href="https://github.com/Vektor010/nuphy-air75-he-profiles/stargazers"><img src="https://img.shields.io/badge/⭐_Поставить_звезду-Star_Repo-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Star"/></a>&nbsp;&nbsp;<a href="https://github.com/Vektor010/nuphy-air75-he-profiles/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/⬇️_Скачать_профили-Download_ZIP-10B981?style=for-the-badge&logo=files&logoColor=white" alt="Download"/></a>
 </div>
 
 ---
@@ -164,17 +159,9 @@
 
 ### • SECURE COMM-CHANNELS •
 
-<a href="https://t.me/nexcorepc/">
-  <img src="https://img.shields.io/badge/Telegram-%40nexcorepc-000000?style=for-the-badge&logo=telegram&logoColor=00F5FF" alt="Telegram">
-</a>&nbsp;
-<a href="https://www.youtube.com/@Skylake159/videos">
-  <img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF00E5" alt="YouTube">
-</a>&nbsp;
-<a href="https://steamcommunity.com/id/159rus/">
-  <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=BD00FF" alt="Steam">
-</a>
+<a href="https://t.me/nexcorepc/"><img src="https://img.shields.io/badge/Telegram-%40nexcorepc-000000?style=for-the-badge&logo=telegram&logoColor=00F5FF" alt="Telegram"/></a>&nbsp;<a href="https://www.youtube.com/@Skylake159/videos"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF00E5" alt="YouTube"/></a>&nbsp;<a href="https://steamcommunity.com/id/159rus/"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=BD00FF" alt="Steam"/></a>
 
-<br/><br/>
+<br/>
 <sub>NexCore PC Ecosystem · Vektor010 · 2026</sub>
 
 </div>
