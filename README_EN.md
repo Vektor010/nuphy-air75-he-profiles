@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="assets/banner.jpg" alt="NuPhy Air75 HE Profiles — CS2, GTA & Typing" width="100%"/>
+<img src="assets/banner_v2.jpg" alt="NuPhy Air75 HE Profiles — CS2, GTA & Typing" width="100%"/>
 
 <br/><br/>
 
@@ -41,7 +41,7 @@
 ---
 
 <div align="center">
-  <img src="assets/profiles-showcase.jpg" alt="M1 Cyber Tactical vs M2 Vice City Neon" width="92%"/>
+  <img src="assets/profiles_v2.jpg" alt="M1 Cyber Tactical vs M2 Vice City Neon" width="92%"/>
   <br/>
   <sub>Left: <b>M1 · Cyber Tactical</b> (Esports + Numpad) &nbsp;|&nbsp; Right: <b>M2 · Vice City Neon</b> (Hybrid Work + Gaming)</sub>
 </div>
@@ -161,12 +161,6 @@ Pair these keyboard profiles with low-latency Windows & CS2 optimizations:
 </a>&nbsp;
 <a href="https://steamcommunity.com/id/159rus/">
   <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=BD00FF" alt="Steam">
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/Vektor010/Vektor010/blob/main/style/README.md">
-  <img src="https://img.shields.io/badge/🎨_Vektor010_Brand_Style-AI_&_GIF_Prompts-050510?style=flat-square&logo=markdown&logoColor=00F0FF" alt="Vektor010 Brand Style & AI Prompts">
 </a>
 
 <br/><br/>
