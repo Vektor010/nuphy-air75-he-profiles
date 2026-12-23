@@ -40,14 +40,6 @@
 
 ---
 
-<div align="center">
-  <img src="assets/profiles_v2.jpg" alt="M1 Cyber Tactical vs M2 Vice City Neon" width="92%"/>
-  <br/>
-  <sub>Left: <b>M1 · Cyber Tactical</b> (Esports + Numpad) &nbsp;|&nbsp; Right: <b>M2 · Vice City Neon</b> (Hybrid Work + Gaming)</sub>
-</div>
-
----
-
 ## 📊 Profile Comparison (`M1` vs `M2`)
 
 | Setting | `M1` — Cyber Tactical (Gaming) | `M2` — Vice City Neon (Hybrid) |
@@ -67,6 +59,12 @@
 
 ## 🎮 Profile `M1` — Cyber Tactical (Esports + GTA Flying)
 
+<div align="center">
+  <img src="assets/m1_cyber_tactical.jpg" alt="M1 Cyber Tactical — NuPhy Air75 HE" width="95%"/>
+</div>
+
+<br/>
+
 Mapped to the **`M1`** hardware switch position:
 
 * **CS2 & Competitive FPS:** `0.30 mm` actuation + `Continuous Rapid Trigger (0.15 mm)` on `WASD` for zero-delay counter-strafing without `SOCD` (100% safe for CS2 Premier/Faceit).
@@ -81,6 +79,12 @@ Mapped to the **`M1`** hardware switch position:
 ---
 
 ## 💼 Profile `M2` — Vice City Neon (Hybrid Typing + Gaming)
+
+<div align="center">
+  <img src="assets/m2_vice_city_neon.jpg" alt="M2 Vice City Neon — NuPhy Air75 HE" width="95%"/>
+</div>
+
+<br/>
 
 Mapped to the middle **`M2 · Windows`** hardware switch position:
 

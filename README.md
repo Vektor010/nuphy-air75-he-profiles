@@ -40,14 +40,6 @@
 
 ---
 
-<div align="center">
-  <img src="assets/profiles_v2.jpg" alt="M1 Cyber Tactical vs M2 Vice City Neon" width="92%"/>
-  <br/>
-  <sub>Слева: <b>M1 · Cyber Tactical</b> (Игры + Numpad) &nbsp;|&nbsp; Справа: <b>M2 · Vice City Neon</b> (Работа + Игры)</sub>
-</div>
-
----
-
 ## 📊 Сравнение профилей (`M1` vs `M2`)
 
 | Параметр | `M1` — Cyber Tactical (Игры) | `M2` — Vice City Neon (Работа + Игры) |
@@ -67,6 +59,12 @@
 
 ## 🎮 Профиль `M1` — Cyber Tactical (Игры + полёты в GTA)
 
+<div align="center">
+  <img src="assets/m1_cyber_tactical.jpg" alt="M1 Cyber Tactical — NuPhy Air75 HE" width="95%"/>
+</div>
+
+<br/>
+
 Предназначен для крайнего положения физического тумблера **`M1`**.
 
 * **CS2 & Шутеры:** `WASD` на `0.30 мм` с `Continuous Rapid Trigger (0.15 мм)` обеспечивают мгновенный контр-стрейф без киков VAC (аппаратный `SOCD` отключён).
@@ -84,6 +82,12 @@
 ---
 
 ## 💼 Профиль `M2` — Vice City Neon (Печать + Игры)
+
+<div align="center">
+  <img src="assets/m2_vice_city_neon.jpg" alt="M2 Vice City Neon — NuPhy Air75 HE" width="95%"/>
+</div>
+
+<br/>
 
 Предназначен для среднего положения физического тумблера **`M2 · Windows`** — идеальный гибрид на каждый день:
 
